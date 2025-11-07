@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+venv/
+*.pyc
+.env
+mongodb_atlas_url.env
+uploads/
+*.h5
+*.pkl
+*.csv

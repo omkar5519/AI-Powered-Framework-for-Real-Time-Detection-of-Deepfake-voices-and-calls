@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: streamlit-fake-audio-detector
+    env: docker
+    plan: starter
+    autoDeploy: true
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: TWILIO_ACCOUNT_SID
+        sync: false
+      - key: TWILIO_AUTH_TOKEN
+        sync: false
+      - key: TWILIO_PHONE_NUMBER
+        sync: false
